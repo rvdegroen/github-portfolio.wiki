@@ -1,1 +1,1 @@
-Welcome to the github-repository wiki!
+Since this is a school exercise, this page will be dedicated the documentation of the briefing and it's progress in english. 
