@@ -1,9 +1,19 @@
-# Briefing
-Since this is a school exercise, this page will be dedicated to the briefing of that exercise. 
+# Table of Contents
 
-1. I need to build my own portfolio with the Github API. 
-2. Use wafs and csstr techniques. 
-3. Build it according to quick hack & prototype. 
+- [Briefing](#briefing)
+  - [Requirements](#requirements)
+- [Where to start](#where-to-start)
+- [Where to go](#where-to-go)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+# Briefing
+
+Since this is a school exercise, this page will be dedicated to the briefing of that exercise.
+
+1. I need to build my own portfolio with the Github API.
+2. Use wafs and csstr techniques.
+3. Build it according to quick hack & prototype.
 
 ## Requirements
 
@@ -21,5 +31,5 @@ Since this is a school exercise, this page will be dedicated to the briefing of 
 
 # Where to go
 
-- You're not getting graded, you just need to DO IT. 
+- You're not getting graded, you just need to DO IT.
 - It's mostly about qualities and application of your techniques from previous subjects, such as wafs and csstr, not explicit your code.
