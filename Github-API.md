@@ -11,14 +11,8 @@ I made a list of things that I might need to fetch from this API:
 - user's bio or description
 - user's repositories
 
-# Getting all repositories
+Normally you would need a acces token to use the github API, but I did not do that. I simply used the link that was provided, without any headers and just used a regular async await fetch function.
 
-Since getting all the repositories of a specific user is the most important aspect, I started with that.
+# Routie
 
-I simply googled for the Github REST API and stumbled upon the following link: https://docs.github.com/en/rest?apiVersion=2022-11-28
-
-Then I clicked on "overview" to look for "repositories".
-
-# Useful links
-
-1. https://docs.github.com/en/rest/users/users?apiVersion=2022-11-28
+For my routing I used routie, just to make it for myself a bit easier. I also didn't have enough time so this was pretty good.
