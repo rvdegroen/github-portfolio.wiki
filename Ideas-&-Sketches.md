@@ -17,3 +17,7 @@ For mobile screen:
 For desktop screen:
 
 [[/images/sketch2.png]]
+
+I also made a wireframe Hi-Fi for desktop screen, because I wanted to change it a bit from my original sketch.
+
+[[/images/hifi.png]]
